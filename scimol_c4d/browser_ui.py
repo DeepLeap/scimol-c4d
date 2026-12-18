@@ -1280,6 +1280,7 @@ class BrowserDialog(legacy.MoleculeDialog):
             "分子球棍生成器 · SciMol C4D (v1.2.0)",
             "出品：与可 | YUKE (DeepLeap)",
             "先理解研究，再呈现视觉",
+            "与可插件交流 QQ 群：979656243",
             "GitHub: https://github.com/DeepLeap/scimol-c4d",
         ]
         if self.current_record is not None:

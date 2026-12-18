@@ -369,7 +369,7 @@ class _AtomSelectionContents:
             2162,
             width=96,
             height=24,
-            tooltip="出品：与可 | YUKE (DeepLeap) — 二维结构与局部外观编辑",
+            tooltip="出品：与可 | YUKE (DeepLeap) · QQ 交流群：979656243 — 二维结构与局部外观编辑",
             align_right=True,
         )
         self.GroupEnd()
@@ -861,6 +861,7 @@ class _AtomSelectionContents:
             "结构详情 · 二维平面编辑窗口",
             "出品：与可 | YUKE (DeepLeap)",
             "先理解研究，再呈现视觉",
+            "与可插件交流 QQ 群：979656243",
             "GitHub: https://github.com/DeepLeap/scimol-c4d",
         ]
         if self._record:

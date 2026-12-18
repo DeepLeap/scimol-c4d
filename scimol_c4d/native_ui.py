@@ -9,6 +9,7 @@ _DEFAULT_BRAND_DIALOG = (
     "分子球棍生成器 · SciMol C4D\n"
     "出品：与可 | YUKE (DeepLeap)\n"
     "先理解研究，再呈现视觉\n"
+    "与可插件交流 QQ 群：979656243\n"
     "GitHub: https://github.com/DeepLeap/scimol-c4d"
 )
 
@@ -22,7 +23,7 @@ class BrandLogoArea(_GeUserArea):
         self._owner = owner
         self._width = max(48, int(width))
         self._height = max(18, int(height))
-        self._tooltip = tooltip or "出品：与可 | YUKE (DeepLeap)"
+        self._tooltip = tooltip or "出品：与可 | YUKE (DeepLeap) · QQ 交流群：979656243"
         self._align_right = bool(align_right)
         self._bitmaps = {}
 

@@ -9,15 +9,21 @@ def build(p, ids):
     fit = c4d.BFH_SCALEFIT
     stretch = fit | c4d.BFV_SCALEFIT
     p.SetTitle("分子资源库")
-    p.GroupBegin(2, fit, cols=2)
+    p.GroupBegin(2, fit, cols=3)
     p.GroupBorderSpace(10, 6, 10, 4)
+    p.GroupSpace(8, 0)
     p.AddStaticText(0, fit | getattr(c4d, "BFV_CENTER", 0), name="分子资源库")
+    p.AddStaticText(
+        0,
+        getattr(c4d, "BFH_RIGHT", 0) | getattr(c4d, "BFV_CENTER", 0),
+        name="QQ群：979656243",
+    )
     add_brand_logo(
         p,
         ids.BRAND_LOGO,
         width=104,
         height=28,
-        tooltip="出品：与可 | YUKE (DeepLeap) — 点击查看作者与当前分子信息",
+        tooltip="出品：与可 | YUKE (DeepLeap) · QQ 交流群：979656243 — 点击查看详情与当前分子信息",
         align_right=True,
     )
     p.GroupEnd()

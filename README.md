@@ -9,7 +9,7 @@
 <p>
   <b>简体中文</b> · <a href="./README.en.md">English</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="#安装与-ai-适配">AI 一键安装</a> · <a href="#跨软件扩展">Blender / 多软件适配</a> · <a href="#核心亮点">核心亮点</a> · <a href="#快速上手">ChemDraw 联动</a>
+  <a href="#安装与-ai-适配">AI 一键安装</a> · <a href="#跨软件扩展">Blender / 多软件适配</a> · <a href="#核心亮点">核心亮点</a> · <a href="#快速上手">ChemDraw 联动</a> · <a href="#交流与反馈">QQ 交流群：979656243</a>
 </p>
 
 </div>
@@ -66,7 +66,7 @@
 1. 先克隆或下载该仓库，并认真阅读仓库内的 `docs/AI_ADAPTER_GUIDE.md`、核心数据协议及几何算法章节。
 2. 直接复用仓库已有的 `.runtime` 化学解析后台（运行 `安装运行环境.ps1` 构建）、`scimol_c4d/chemistry_worker.py`、`display_geometry.py`、`appearance_scale.py` 与 `COLOR_PRESETS` 科研配色体系（支持名称/分子式/SMILES 搜索及 ChemDraw 复制导入），不要重写化学解析部分。
 3. 参照 `scimol_c4d/c4d_builder.py` 中的球体缩放、多键偏移与双色共价键等长分界算法，用【目标软件】的原生 Python API 编写模型实例化、PBR/节点材质构建及简洁侧边栏 UI。
-4. 保留原作者「与可 | YUKE (DeepLeap)」署名信息与 MIT 协议，并在完成后告诉我如何安装使用。
+4. 保留原作者「与可 | YUKE (DeepLeap)」署名、与可插件交流 QQ 群（979656243）与 MIT 协议，并在完成后告诉我如何安装使用。
 ````
 
 ## 快速上手
@@ -103,6 +103,11 @@ scimol-c4d/
 | **开箱默认环境** | Windows · Cinema 4D（默认原生面板 + Redshift 节点材质；其他版本或标准/第三方渲染器可用上方 AI 提示词一键适配） |
 | **化学后台依赖** | 本机需有 64 位 Python 3.10~3.13（仅用于隔离创建 `.runtime` 化学解析环境，不改动 C4D/Blender 内置环境） |
 | **支持分子范围** | 单个共价连接分子，最多 300 个原子（含氢）；暂不支持盐、晶体晶胞、蛋白质大分子及图片 OCR 识图 |
+
+## 交流与反馈
+
+- **与可插件交流 QQ 群**：`979656243`（SciMol C4D 及与可其他插件/效率工具的安装答疑、版本适配与功能交流）
+- **问题与建议**：欢迎提交 [GitHub Issues](https://github.com/DeepLeap/scimol-c4d/issues)
 
 <details>
 <summary>开发者本地自检命令</summary>

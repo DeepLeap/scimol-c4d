@@ -9,7 +9,7 @@
 <p>
   <a href="./README.md">简体中文</a> · <b>English</b>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="#installation--ai-setup">AI One-Click Install</a> · <a href="#cross-dcc-adaptation">Blender / Cross-DCC</a> · <a href="#highlights">Highlights</a> · <a href="#quick-workflow">ChemDraw Workflow</a>
+  <a href="#installation--ai-setup">AI One-Click Install</a> · <a href="#cross-dcc-adaptation">Blender / Cross-DCC</a> · <a href="#highlights">Highlights</a> · <a href="#quick-workflow">ChemDraw Workflow</a> · <a href="#community--feedback">QQ Group: 979656243</a>
 </p>
 
 </div>
@@ -66,7 +66,7 @@ Please port the open-source molecule builder https://github.com/DeepLeap/scimol-
 1. Clone/download the repository and read `docs/AI_ADAPTER_GUIDE.md` to understand the decoupled data protocol and 3D geometry formulas.
 2. Reuse the existing `.runtime` chemistry backend (created by `安装运行环境.ps1`), `scimol_c4d/chemistry_worker.py`, `display_geometry.py`, `appearance_scale.py`, and `COLOR_PRESETS` (supporting name/formula/SMILES search and ChemDraw copy/import) directly without rewriting chemistry logic.
 3. Implement native object instancing, PBR/node materials, and a compact sidebar UI in [Target App] following the sphere scaling, multi-bond offset, and split-color bond junction math documented in `scimol_c4d/c4d_builder.py` and the adapter guide.
-4. Keep the original attribution "与可 | YUKE (DeepLeap)" and MIT License, and show me how to load and use the ported plugin.
+4. Keep the original attribution "与可 | YUKE (DeepLeap)", YUKE plugins QQ group (979656243), and MIT License, and show me how to load and use the ported plugin.
 ````
 
 ## Quick Workflow
@@ -103,6 +103,11 @@ scimol-c4d/
 | **Default Host** | Windows · Cinema 4D (native UI + Redshift node materials out of the box; earlier C4D versions or other renderers can be adapted automatically via the AI prompt above) |
 | **Isolated Runtime** | 64-bit Python 3.10–3.13 (used solely for the project-local `.runtime` chemistry environment; never modifies C4D/Blender Python) |
 | **Molecule Scope** | Single covalently connected molecules up to 300 atoms (incl. H); salts, crystal cells, proteins, and image OCR are out of scope |
+
+## Community & Feedback
+
+- **YUKE Plugins QQ Group (ZH)**: `979656243` (setup help, DCC/renderer adaptation, and discussion for SciMol C4D & other YUKE plugins/tools)
+- **Bug Reports & Ideas**: Open an issue on [GitHub Issues](https://github.com/DeepLeap/scimol-c4d/issues)
 
 <details>
 <summary>Developer Verification Command</summary>

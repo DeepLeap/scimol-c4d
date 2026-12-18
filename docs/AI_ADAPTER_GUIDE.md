@@ -129,4 +129,4 @@ backend.close()
    - **入口与面板**：新建 Blender Add-on（`bl_info` + `bpy.types.Panel` 挂载在 `VIEW_3D` → `UI` 侧栏），包含搜索框、ChemDraw 剪贴板粘贴/文件导入按钮、外观模式与 5 套科研配色下拉框。
    - **高效建模（实例化）**：为所有球体创建一个共用高细分 `bmesh` UV 球 Mesh 数据块，为化学键创建一个标准单位高度（`height=1.0`，轴向沿 `Z` 或 `Y`）圆柱 Mesh 数据块；通过 `bpy.data.objects.new(name, shared_mesh)` 批量实例化到分子专属 Collection 下，用 `obj.scale` 和四元数/旋转矩阵定位每个原子和半键圆柱。
    - **材质构建**：为每种元素创建复用材质（开启 `mat.use_nodes = True`），向 `Principled BSDF` 的 `Base Color` 写入配色表 RGB（RGBA 补 `1.0`）并适度调节 `Roughness`（如 `0.28`）以适配 Cycles / Eevee。
-   - **保持「与可 | YUKE」开源署名**：保留仓库原有 MIT 版权与原作者署名信息。
+   - **保持「与可 | YUKE」开源署名与交流群**：保留仓库原有 MIT 版权、原作者署名及与可插件交流 QQ 群（`979656243`）。
